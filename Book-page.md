@@ -14,9 +14,10 @@ I would like to show all the details in a tabular format. It should also contain
 
 Coming to the server side we need to create a new route /bookpage in application.py  where the page should be redirected to this particular route as soon as we clicked on the particular book from the search  results. 
 
-whenever the request is received it should check whether the book is present in the database or not. If it is present in the database all the details of the book such as **isbn,title,author,Year of publication** should be retrieved from the database and the whole data should be passed on to the bookpage template. GET request method is used in order to send some GET parameters through the requested URL.
+whenever the request is received it should check whether the book is present in the database or not. If it is present in the database all the details of the book such as **isbn,title,author,Year of publication** should be retrieved from the database and the whole data should be passed on to the bookpage template. GET request method is used in order to send some GET parameters through the requested URL. POST request method is used to send some data to the server. It sends a POST request to the specified url.
 
 The bookpage template receives the data and display it on the webpage. This template can be styled by using .css files.
 
 # **Data Model**
 
+An Object Relational Model are to be created and used where it should support the objects,classes just like Object Oriented models and it should suppoert tabular structures, datatypes etc;
