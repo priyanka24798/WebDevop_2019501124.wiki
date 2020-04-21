@@ -10,7 +10,7 @@ Once the user searched for a particular book in the search bar, It will show dif
 
 # **Server-side Design**
 
-Coming to the server side we need to create a new route /bookpage in application.py  where the page should be redirected to this particular route as soon as we clicked on the particular book from the search  results. whenever the request is received it should check whether the book is present in the database or not. If it is present in the database all the details of the book such as **isbn, title, author, Year of publication **should be retrieved from the database and the whole data should be passed on to the bookpage template. GET request method is used in order to send some GET parameters through the requested URL.
+Coming to the server side we need to create a new route /bookpage in application.py  where the page should be redirected to this particular route as soon as we clicked on the particular book from the search  results. whenever the request is received it should check whether the book is present in the database or not. If it is present in the database all the details of the book such as **isbn,title,author,Year of publication** should be retrieved from the database and the whole data should be passed on to the bookpage template. GET request method is used in order to send some GET parameters through the requested URL.
 
 The bookpage template receives the data and display it on the webpage. This template can be styled by using .css files.
 
