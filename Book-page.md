@@ -21,4 +21,5 @@ GET request method is used in order to send some GET parameters through the requ
 
 # **Data Model**
 
-An Object Relational Model are to be created and used where it should support the objects,classes just like Object Oriented models and it should suppoert tabular structures, datatypes etc;
+An Object Relational Model are to be created and used where it should support the objects,classes just like Object Oriented models and it should support tabular structures, datatypes etc;
+
