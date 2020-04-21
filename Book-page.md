@@ -4,9 +4,9 @@ Feature: Book Page
 
 Once the user searched for a particular book in the search bar, It will show different results based on the search name. So whenever the user clicked on particular book it should be redirected to a book page where it should show all the details of that particular book such as book title, author name, year of publication, isbn number. I would like to show all the details in a tabular format. It should also contain other column where all the reviews of that particular book should be displayed.
 
-templates: bookpage.html (front-end html)
+**templates:** bookpage.html (front-end html)
 
-css: bookpage.css (styling sheet for that bookpage)
+**css:** bookpage.css (styling sheet for that bookpage)
 
 # **Server-side Design**
 
