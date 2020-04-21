@@ -6,9 +6,9 @@ Once the user searched for a particular book in the search bar, It will show dif
 
 I would like to show all the details in a tabular format. It should also contain other column where all the reviews of that particular book should be displayed.
 
-### **Templates:** bookpage.html (front-end html)
+### **Templates:**   bookpage.html (front-end html)
 
-### **css:** bookpage.css (styling sheet for that bookpage)
+### **css:**    bookpage.css (styling sheet for that bookpage)
 
 # **Server-side Design**
 
