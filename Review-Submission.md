@@ -9,7 +9,7 @@ On the Book-Page, after displaying the ISBN,title,Author,No.of reviews and avera
 * The user can only enter a review once for a book.
 * The user after submitting the review, he can opt for logout or home-page.
 * If he opts for home-page, he can search for other books.
-* If the user gives invalid details of ISBN, title or author-name; we will display a message "Invalid Entry". So that, the user can a valid details.
+* If the user gives invalid details of ISBN, title or author-name; we will display a message "Invalid Entry". So that, the user can enter the valid details.
 
 # **Data-Model :**
 
